@@ -2,6 +2,9 @@
 
 **Understand threats. Identify risks. Stay protected.**
 
+- **Live Web App (Mobile & Desktop):** https://yashasdv.github.io/CyberSafe/
+- **GitHub Repository:** https://github.com/yashasdv/CyberSafe
+
 CyberSafe is a defensive, offline-first, privacy-first **Android mobile application** built with **React Native + Expo (JavaScript)** to help everyday smartphone users in India — including senior citizens, college students, working professionals, and users with limited digital literacy — recognize online scams, inspect suspicious messages and URLs locally, learn preventive habits, and respond calmly during cyber fraud incidents.
 
 ---
