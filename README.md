@@ -139,6 +139,14 @@ eas build -p android --profile production
 
 ---
 
+## Documentation
+
+- [`USER_MANUAL.md`](./USER_MANUAL.md) — Step-by-step guide on how to use CyberSafe and what every feature does
+- [`TASKS.md`](./TASKS.md) — Live phase checklist & current verification status
+- [`TEST_PLAN.md`](./TEST_PLAN.md) — Unit tests, privacy/safety checks, and manual Android QA checklist
+
+---
+
 ## Disclaimer & Known Limitations
 
 - **No Government Affiliation:** CyberSafe is an independent educational awareness tool and is not affiliated with, operated by, or endorsed by any government agency. It cannot freeze bank accounts, file official complaints, or recover stolen money.
